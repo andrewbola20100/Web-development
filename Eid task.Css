@@ -1,0 +1,28 @@
+@import 
+url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    background-color: midnightblue;
+}
+span{
+    font-style: italic;
+    color:aquamarine;
+}
+ul{
+    font:bold;
+    color:aquamarine;
+}
+#paragraph{
+color:blueviolet;
+text-align:left;
+text-decoration:dotted;
+text-transform:lowercase;
+letter-spacing: normal;
+line-height: normal;
+word-spacing: normal;
+}
+.talabat form{
+    font-family:'Times New Roman', Times, serif;
+    font-size:medium;
+    font-weight: 100;
+    font-style: italic;
+}
